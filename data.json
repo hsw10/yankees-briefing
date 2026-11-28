@@ -1,5 +1,5 @@
 {
-  "refreshedAt": "2026-11-27T21:52:02.677671+00:00",
+  "refreshedAt": "2026-11-28T20:48:54.897169+00:00",
   "sites": [
     {
       "name": "Pinstripe Alley",
@@ -9,6 +9,27 @@
       "kind": "feed",
       "accent": "#d4a72c",
       "posts": [
+        {
+          "title": "Yankees Birthday of the Day: Dave Righetti",
+          "url": "https://www.pinstripealley.com/yankees-history-trivia/215566/yankees-history-dave-righetti-birthday-november-28-pitcher-1980s",
+          "published": "2026-11-28T11:00:00+00:00",
+          "excerpt": "Entering the final days of the second-to-last month in this Birthday series, where we’re celebrating a Yankee a day, our next selection is Dave Righetti, to whom we wish a happy birthday turning 68 this Saturday. Dave is",
+          "image": ""
+        },
+        {
+          "title": "Today on Pinstripe Alley – 11/28/26",
+          "url": "https://www.pinstripealley.com/pinstripe-alley-discussions/215568/yankees-mlb-pinstripe-alley-11-28-26",
+          "published": "2026-11-28T06:00:00+00:00",
+          "excerpt": "We’re easing towards the end of the Thanksgiving break, and closer and closer to a lockout-shaped break imposed by MLB owners. We’ll see if the league has one last offseason frenzy in it before things go dark. We saw a f",
+          "image": ""
+        },
+        {
+          "title": "Yankees news: Black Friday Shopping",
+          "url": "https://www.pinstripealley.com/yankees-news/215626/yankees-news-catcher-hot-stove-jazz-chisholm-blue-jays-ryan-yarbrough-cubs",
+          "published": "2026-11-28T00:00:00+00:00",
+          "excerpt": "MLB Trade Rumors | Mark Polishuk: Ever since the trade deadline, the Yankees have made it very clear that they have wanted to add to their catching contingent, looking for a right-handed bat to go alongside the lefty-swi",
+          "image": ""
+        },
         {
           "title": "Blue Jays sign former Yankees second baseman Jazz Chisholm Jr.",
           "url": "https://www.pinstripealley.com/yankees-news/215604/blue-jays-jazz-chisholm-yankees-free-agent-2027-infield-second-base",
@@ -21,27 +42,6 @@
           "url": "https://www.pinstripealley.com/pinstripe-alley-discussions/215428/mlb-yankees-hat-percy-jackson-invisibility",
           "published": "2026-11-27T13:00:00+00:00",
           "excerpt": "Earlier today, the third and fourth episodes of Percy Jackson and the Olympians season three premiered on Disney+. Adapted from the Rick Riordan books of the same name, the series centers on the titular son of Poseidon a",
-          "image": ""
-        },
-        {
-          "title": "Yankee Birthday of the Day: Bullet Joe Bush",
-          "url": "https://www.pinstripealley.com/yankees-history-trivia/215402/yankee-history-bullet-joe-bush-birthday-november-27-world-series-athletics-red-sox",
-          "published": "2026-11-27T11:00:00+00:00",
-          "excerpt": "A good chunk of the heroes from Yankees history are one-team players who spent their entire careers in the Bronx. I’m talking Lou Gehrig, Joe DiMaggio, and Mickey Mantle to modern ones like Derek Jeter and Aaron Judge. H",
-          "image": ""
-        },
-        {
-          "title": "Yankees Potential Free Agent Target: Seiya Suzuki",
-          "url": "https://www.pinstripealley.com/yankees-roster/215485/yankees-free-agent-target-seiya-suzuki-outfielder-cubs-randy-arozarena",
-          "published": "2026-11-27T09:00:00+00:00",
-          "excerpt": "The hot stove has combusted into an inferno with less than a week to go before the expiration of the CBA at 11:59 pm ET on December 1st. Tarik Skubal was the first domino to fall, igniting a flurry of subsequent moves th",
-          "image": ""
-        },
-        {
-          "title": "Yankees 2026 Roster Report Cards: Carlos Rodón",
-          "url": "https://www.pinstripealley.com/yankees-roster/215489/yankees-2026-report-card-carlos-rodon-starting-pitcher-left-handed-bone-spurs",
-          "published": "2026-11-27T07:00:00+00:00",
-          "excerpt": "Of all the pitchers on the Yankees’ roster, Carlos Rodón was the hardest for me to grade. His traditional numbers, a 7-3 record, 2.67 ERA, and 91 strikeouts, look great in the context of playing only half a season. Howev",
           "image": ""
         }
       ],
@@ -101,6 +101,13 @@
       "accent": "#df3b31",
       "posts": [
         {
+          "title": "Yankees, Blue Jays “Among The Finalists” For Adrian Morejon",
+          "url": "https://www.mlbtraderumors.com/2026/11/yankees-blue-jays-among-the-finalists-for-adrian-morejon.html",
+          "published": "2026-11-28T18:10:09+00:00",
+          "excerpt": "A “decision [is] possible as soon as today” from Adrian Morejon, Sportsnet’s Ben Nicholson-Smith writes, as the southpaw’s “market is very strong.” The Yankees and Blue Jays are “among the finalists” for the former All-S",
+          "image": ""
+        },
+        {
           "title": "Yankees Reportedly Considering Luis Campusano, Freddy Fermin",
           "url": "https://www.mlbtraderumors.com/2026/11/yankees-reportedly-considering-luis-campusano-freddy-fermin.html",
           "published": "2026-11-27T14:41:51+00:00",
@@ -127,13 +134,6 @@
           "published": "2026-11-25T16:37:08+00:00",
           "excerpt": "The Yankees are hiring former Orioles skipper Brandon Hyde as their new bench coach, Ken Rosenthal of The Athletic reports. Manager Aaron Boone’s former bench coach, Brad Ausmus, was hired as the Astros’ new skipper earl",
           "image": ""
-        },
-        {
-          "title": "Latest On Adrian Morejon’s Market",
-          "url": "https://www.mlbtraderumors.com/2026/11/latest-on-adrian-morejons-market.html",
-          "published": "2026-11-25T01:11:56+00:00",
-          "excerpt": "With Trevor Rogers coming off the board last night, Adrian Morejon is the only unsigned pitcher who is still attached to the qualifying offer. The star setup man reportedly plans to remain in the bullpen despite getting ",
-          "image": ""
         }
       ],
       "status": "ok"
@@ -147,6 +147,27 @@
       "accent": "#1c4d8c",
       "posts": [
         {
+          "title": "Yankees reportedly eyeing another former player after Gary Sánchez chase that'll have fans floored",
+          "url": "https://yanksgoyard.com/yankees-reportedly-eyeing-another-former-player-after-gary-sanchez-chase-that-ll-have-fans-floored?utm_source=RSS",
+          "published": "2026-11-28T15:49:00+00:00",
+          "excerpt": "The Yankees have checked in on former players Gary Sánchez and Tyler Austin, two familiar faces who could add right-handed depth behind Austin Wells and at first.",
+          "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_5729,h_3222,x_0,y_56/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/43/01m8f4s5yee4eprb20bc.jpg"
+        },
+        {
+          "title": "Yankees lose expected roster casualty to Cubs in wake of Brent Suter signing",
+          "url": "https://yanksgoyard.com/yankees-lose-expected-roster-casualty-to-cubs-in-wake-of-brent-suter-signing?utm_source=RSS",
+          "published": "2026-11-28T13:47:00+00:00",
+          "excerpt": "Ryan Yarbrough will go to the Chicago Cubs after leaving the New York Yankees.",
+          "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_3018,h_1697,x_0,y_50/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/43/01m8h4azv9j08pb97bk1.jpg"
+        },
+        {
+          "title": "Yankees could benefit from key changes Jonathan Loaisiga made with Diamondbacks",
+          "url": "https://yanksgoyard.com/yankees-could-benefit-from-key-changes-jonathan-loaisiga-made-with-diamondbacks?utm_source=RSS",
+          "published": "2026-11-28T12:32:00+00:00",
+          "excerpt": "New York Yankees fans feeling unmoved by the Jonathan Loaisiga signing might want to consider that he made some key improvements while away from the Bronx.",
+          "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_2497,h_1404,x_0,y_17/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/43/01m827xnen3tq5vccvhy.jpg"
+        },
+        {
           "title": "Jazz Chisholm Jr. reportedly finalizing deal to join Yankees' rival (no, not the Mets)",
           "url": "https://yanksgoyard.com/jazz-chisholm-jr-reportedly-finalizing-deal-to-join-yankees-rival-no-not-the-mets?utm_source=RSS",
           "published": "2026-11-27T21:01:48+00:00",
@@ -159,27 +180,6 @@
           "published": "2026-11-27T19:06:00+00:00",
           "excerpt": "The New York Yankees seem intent on building a super bullpen, which would be great if it didn't come at the expense of their offensive needs.",
           "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_5426,h_3052,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/43/01m8539s2f3vn6tfc6a8.jpg"
-        },
-        {
-          "title": "Tyler Stephenson’s contract with Reds shows why he was never Yankees’ trade deadline target",
-          "url": "https://yanksgoyard.com/tyler-stephenson-contract-with-reds-shows-why-he-was-never-yankees-trade-deadline-target?utm_source=RSS",
-          "published": "2026-11-27T12:17:00+00:00",
-          "excerpt": "The Yankees were never going to acquire Tyler Stephenson.",
-          "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_5482,h_3083,x_0,y_205/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/43/01m8a3r4fbp4kb0dfs4a.jpg"
-        },
-        {
-          "title": "Projecting Carlos Lagrange’s role with 2027 Yankees after Rule 5 Draft decision",
-          "url": "https://yanksgoyard.com/projecting-carlos-lagrange-role-with-2027-yankees-after-rule-5-draft-decision?utm_source=RSS",
-          "published": "2026-11-26T23:14:00+00:00",
-          "excerpt": "New York Yankees prospect Carlos Lagrange was just added to the 40-man roster, and it's time to predict what his 2027 role will look like with the organization.",
-          "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_5562,h_3128,x_0,y_262/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/43/01m7trx8g5r369dczg6k.jpg"
-        },
-        {
-          "title": "Jonathan Loaisiga’s contract details prove Yankees paid premium despite holding leverage",
-          "url": "https://yanksgoyard.com/jonathan-loaisiga-contract-details-prove-yankees-paid-premium-despite-holding-leverage?utm_source=RSS",
-          "published": "2026-11-26T15:54:00+00:00",
-          "excerpt": "The New York Yankees just committed more than $20 million to a pitcher they weren't willing to pay $5 million last offseason. A bit odd.",
-          "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_3850,h_2165,x_0,y_75/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/43/01m8a0vrkvn23m1dgx06.jpg"
         }
       ],
       "status": "ok"
@@ -214,16 +214,16 @@
           "image": ""
         },
         {
-          "title": "Presenting the 2026 ... All-Awardless Team!",
-          "url": "https://www.mlb.com/yankees/news/mlb-all-awardless-team-2026",
-          "published": "2026-11-27T01:55:37+00:00",
+          "title": "Each team's best single-game performance of '26",
+          "url": "https://www.mlb.com/yankees/news/each-team-s-best-single-game-performance-in-2026",
+          "published": "2026-11-28T03:06:41+00:00",
           "excerpt": "",
           "image": ""
         },
         {
-          "title": "26 things Sarah Langs is thankful for from the 2026 baseball season (which was the best!)",
-          "url": "https://www.mlb.com/yankees/news/things-to-be-thankful-for-from-2026-mlb-season",
-          "published": "2026-11-26T05:00:00+00:00",
+          "title": "Presenting the 2026 ... All-Awardless Team!",
+          "url": "https://www.mlb.com/yankees/news/mlb-all-awardless-team-2026",
+          "published": "2026-11-27T01:55:37+00:00",
           "excerpt": "",
           "image": ""
         }
