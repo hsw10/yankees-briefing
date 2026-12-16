@@ -1,5 +1,5 @@
 {
-  "refreshedAt": "2026-12-16T06:24:20.559938+00:00",
+  "refreshedAt": "2026-12-16T21:35:52.556818+00:00",
   "sites": [
     {
       "name": "Pinstripe Alley",
@@ -9,6 +9,20 @@
       "kind": "feed",
       "accent": "#d4a72c",
       "posts": [
+        {
+          "title": "Yankees Birthday of the Day: Chris Britton",
+          "url": "https://www.pinstripealley.com/yankees-history-trivia/216901/yankees-history-chris-britton-birthday-december-16",
+          "published": "2026-12-16T10:00:00+00:00",
+          "excerpt": "Hold your horses. I bet you thought you were about to hear the story of former All-Star left-handed closer Zack Britton. However, today belongs to another former Baltimore reliever who is often confused with that pitcher",
+          "image": ""
+        },
+        {
+          "title": "Today on Pinstripe Alley – 12/16/26",
+          "url": "https://www.pinstripealley.com/pinstripe-alley-discussions/216881/yankees-mlb-pinstripe-alley-12-16-26",
+          "published": "2026-12-16T06:00:00+00:00",
+          "excerpt": "We’ve led off the last few open threads with some Remember Some Guys-type discussions, so let’s keep things going. If the 2027 MLB season were to start on time (imagine that!), we’d have 98 days until “Opening Night”, wh",
+          "image": ""
+        },
         {
           "title": "Yankees news: Suter talks lockout and more in Q&A",
           "url": "https://www.pinstripealley.com/yankees-news/216925/yankees-news-brent-suter-qna-lockout-stanton-health-roster-status-darwin-rivas-dodgers-wembanyama-comparisons",
@@ -28,20 +42,6 @@
           "url": "https://www.pinstripealley.com/yankees-roster/216861/yankees-free-agent-target-sean-newcomb-rumors-left-handed-reliever-bullpen-swingman-ryan-yarbrough",
           "published": "2026-12-15T07:00:00+00:00",
           "excerpt": "Ryan Yarbrough was a shrewd signing for the Yankees during his two years in pinstripes, filling his role as the team’s multi-inning lefty swingman ably while also making a handful of clutch spot starts. His departure for",
-          "image": ""
-        },
-        {
-          "title": "Today on Pinstripe Alley – 12/15/26",
-          "url": "https://www.pinstripealley.com/pinstripe-alley-discussions/216873/today-on-pinstripe-alley-yankees-12-15-26",
-          "published": "2026-12-15T06:00:00+00:00",
-          "excerpt": "When we’re adrift in the middle of the offseason with nothing to go by, there’s really no rhyme or reason to what we use to lead the day off with other than Remembering Some Guys. The 2012 Yankees were the end of the lin",
-          "image": ""
-        },
-        {
-          "title": "Yankees news: Gardner for Hall of Grit",
-          "url": "https://www.pinstripealley.com/yankees-news/216851/yankees-news-gardner-hall-of-fame-brewers-arraez-frazier-bullpen",
-          "published": "2026-12-15T00:00:00+00:00",
-          "excerpt": "FanGraphs | Jay Jaffe: As part of his annual examination of the year’s Hall of Fame ballot, noted Cooperstown expert Jay Jaffe has provided an in-depth look at the grittiest candidate: Brett Gardner. I imagine most reade",
           "image": ""
         }
       ],
@@ -101,6 +101,13 @@
       "accent": "#df3b31",
       "posts": [
         {
+          "title": "Read The Transcript Of Our Live Chat With Former MLB Pitcher Luis Avilán",
+          "url": "https://www.mlbtraderumors.com/2026/12/live-chat-with-former-mlb-pitcher-luis-avilan.html",
+          "published": "2026-12-16T17:55:12+00:00",
+          "excerpt": "Luis Avilán had a ten-year career as a left-handed reliever. Born in Venezuela, the Braves signed him as an international amateur in 2005. He worked his way up the minor league ladder and made his major league debut in 2",
+          "image": ""
+        },
+        {
           "title": "Giants Acquire International Bonus Money From Yankees",
           "url": "https://www.mlbtraderumors.com/2026/12/giants-acquire-international-bonus-money-from-yankees.html",
           "published": "2026-12-15T18:05:08+00:00",
@@ -127,13 +134,6 @@
           "published": "2026-12-11T16:40:39+00:00",
           "excerpt": "Yankees infielder Luis García Jr. could play some third base in winter ball this offseason. Manager Aaron Boone mentioned the possibility on the Talkin’ Yanks podcast, just before the lockout was implemented. García has ",
           "image": ""
-        },
-        {
-          "title": "Minor League Rule 5 Draft Results",
-          "url": "https://www.mlbtraderumors.com/2026/12/minor-league-rule-5-draft-results.html",
-          "published": "2026-12-09T20:08:43+00:00",
-          "excerpt": "With the ongoing lockout and transactions freeze, the major league portion of the Rule 5 draft has been postponed. The minor league portion occurred as scheduled today. The major and minor league portions would normally ",
-          "image": ""
         }
       ],
       "status": "ok"
@@ -147,6 +147,27 @@
       "accent": "#1c4d8c",
       "posts": [
         {
+          "title": "Forgotten Yankees fan favorite resurfaces with big contract in Japan",
+          "url": "https://yanksgoyard.com/forgotten-yankees-fan-favorite-resurfaces-with-big-contract-in-japan?utm_source=RSS",
+          "published": "2026-12-16T16:06:00+00:00",
+          "excerpt": "Former New York Yankees slugger Luke Voit just earned himself a four-year contract in Japan's Nippon Professional Baseball league.",
+          "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_3458,h_1945,x_0,y_26/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/43/01m9rwxr8sev630mg5yw.jpg"
+        },
+        {
+          "title": "Yankees make slew of minor league signings, including return of throwback fan favorite",
+          "url": "https://yanksgoyard.com/yankees-make-slew-of-minor-league-signings-including-return-of-throwback-fan-favorite?utm_source=RSS",
+          "published": "2026-12-16T14:23:42+00:00",
+          "excerpt": "The New York Yankees made a slew of moves on Tuesday, welcoming back two players to the organization.",
+          "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_5228,h_2940,x_0,y_178/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/43/01m9zhpytny2d533nq3v.jpg"
+        },
+        {
+          "title": "Yankees History: Remembering one of the worst Brian Cashman signings in former hated Red Sox",
+          "url": "https://yanksgoyard.com/yankees-history-remembering-one-of-the-worst-brian-cashman-signings-in-former-hated-red-sox?utm_source=RSS",
+          "published": "2026-12-16T12:04:00+00:00",
+          "excerpt": "This was a brutal Yankees signing by Brian Cashman.",
+          "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_3000,h_1687,x_0,y_76/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/43/01m9tsnkksx23rfrc55w.jpg"
+        },
+        {
           "title": "Yankees' Luis Garcia Jr. caps monster LIDOM performance with massive home run off Trevor Bauer",
           "url": "https://yanksgoyard.com/yankees-luis-garcia-jr-caps-monster-lidom-performance-with-massive-home-run-off-trevor-bauer?utm_source=RSS",
           "published": "2026-12-15T23:10:00+00:00",
@@ -159,27 +180,6 @@
           "published": "2026-12-15T19:43:57+00:00",
           "excerpt": "The New York Yankees officially lost international free agent Darwin Rivas to the Los Angeles Dodgers.",
           "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_5162,h_2903,x_0,y_137/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/43/01m9xkh87h5dy598hq64.jpg"
-        },
-        {
-          "title": "Yankees' presence in 2026 Bowman Draft baseball checklist is absolutely ideal",
-          "url": "https://yanksgoyard.com/yankees-presence-in-2026-bowman-draft-baseball-checklist-is-absolutely-ideal?utm_source=RSS",
-          "published": "2026-12-15T16:46:00+00:00",
-          "excerpt": "The New York Yankees have four recent draft prospects in 2026 Bowman Draft, according to the newly released checklist.",
-          "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4267,h_2400,x_0,y_113/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/43/01m9jr0g70pq9wd8c7v1.jpg"
-        },
-        {
-          "title": "Yankees steal catching prospect from Red Sox immediately after power breakout",
-          "url": "https://yanksgoyard.com/yankees-steal-catching-prospect-from-red-sox-immediately-after-power-breakout?utm_source=RSS",
-          "published": "2026-12-15T15:41:00+00:00",
-          "excerpt": "The New York Yankees signed 23-year-old catcher Ronald Rosario from the Boston Red Sox organization.",
-          "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_2757,h_1550,x_0,y_67/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/43/01m9wzwyyxsrt0w6rbr0.jpg"
-        },
-        {
-          "title": "Yankees Rumors: All-Star bullpen addition could be post-lockout free agency move",
-          "url": "https://yanksgoyard.com/yankees-rumors-all-star-bullpen-addition-could-be-post-lockout-free-agency-move?utm_source=RSS",
-          "published": "2026-12-15T14:17:00+00:00",
-          "excerpt": "The New York Yankees have been linked to an All-Star closer in free agency during the lockout. Could they make the move when transactions are permitted again?",
-          "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_3804,h_2139,x_0,y_49/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/43/01m9v3dmx75bej980w54.jpg"
         }
       ],
       "status": "ok"
