@@ -1,5 +1,5 @@
 {
-  "refreshedAt": "2026-12-29T20:40:44.683764+00:00",
+  "refreshedAt": "2026-12-30T20:07:44.320906+00:00",
   "sites": [
     {
       "name": "Pinstripe Alley",
@@ -9,6 +9,27 @@
       "kind": "feed",
       "accent": "#d4a72c",
       "posts": [
+        {
+          "title": "Yankees Potential Free Agent Target: Jeff McNeil",
+          "url": "https://www.pinstripealley.com/yankees-roster/217673/yankees-free-agent-target-jeff-mcneil-rumors-super-utility-second-base-third-base-center-field",
+          "published": "2026-12-30T07:00:00+00:00",
+          "excerpt": "It’s December 30th and the Yankees still don’t have a center fielder! All joking aside, the Yankees have some position player shopping to do once a new CBA is ratified. After allowing Trent Grisham to depart in free agen",
+          "image": ""
+        },
+        {
+          "title": "Today on Pinstripe Alley – 12/30/26",
+          "url": "https://www.pinstripealley.com/pinstripe-alley-discussions/217708/today-on-pinstripe-alley-yankees-12-30-26",
+          "published": "2026-12-30T06:00:00+00:00",
+          "excerpt": "We’re in the final stretch — 2026 has just today and tomorrow left before we head into the unknown of the new year. We’ve got plenty in store to get you through the day as the countdown to the countdown begins, starting ",
+          "image": ""
+        },
+        {
+          "title": "Yankees news: Mark Teixeira against salary cap",
+          "url": "https://www.pinstripealley.com/yankees-news/217679/yankees-news-mark-teixeira-salary-cap-jimmy-crooks-will-warren-tyler-austin",
+          "published": "2026-12-30T00:00:00+00:00",
+          "excerpt": "NJ.com | Adam Zagoria: Surprise, surprise: Mark Teixeira has a take on current events that I don’t find absolutely appalling. In a conversation with ESPN’s Jeff Passan regarding the MLB lockout and a potential salary cap",
+          "image": ""
+        },
         {
           "title": "Sporcle quiz: Name the entire 2026 New York Yankees roster",
           "url": "https://www.pinstripealley.com/pinstripe-alley-discussions/217625/yankees-2026-roster-quiz-name-players-sporcle",
@@ -21,27 +42,6 @@
           "url": "https://www.pinstripealley.com/yankees-history-trivia/172748/yankees-history-birthdays-famous-players-born-on-this-day",
           "published": "2026-12-29T10:02:19+00:00",
           "excerpt": "During my tenure at Pinstripe Alley—hell, during my entire time as a baseball fan—I’ve never been shy about delving into the team’s history and exploring the lives of its long roll call of players, both incredible and re",
-          "image": ""
-        },
-        {
-          "title": "Yankees Birthday of the Day: Frank Delahanty",
-          "url": "https://www.pinstripealley.com/yankees-history-trivia/217607/yankees-history-frank-delahanty-birthday-december-29-left-fielder-highlanders",
-          "published": "2026-12-29T10:00:00+00:00",
-          "excerpt": "MLB has seen its share of baseball family dynasties, from the Boones to the Bells, the Griffeys to the Guerreros, the Alous, the Hairstons, and the Bonds. However, you have to go all the way back to the 1800s to get perh",
-          "image": ""
-        },
-        {
-          "title": "Yankees Potential Free Agent Target: Gabriel Arias",
-          "url": "https://www.pinstripealley.com/yankees-roster/217539/yankees-free-agent-rumors-gabriel-urias-cleveland-infielder-third-base",
-          "published": "2026-12-29T07:00:00+00:00",
-          "excerpt": "If you were to ask any Yankees fans what their priority would be for the front office once the lockout ends, the answer would almost certainly be a resounding, “Duh, we need a new third baseman.” Few here at Pinstripe Al",
-          "image": ""
-        },
-        {
-          "title": "Today on Pinstripe Alley – 12/29/26",
-          "url": "https://www.pinstripealley.com/pinstripe-alley-discussions/217600/today-on-pinstripe-alley-12-29-26",
-          "published": "2026-12-29T06:00:00+00:00",
-          "excerpt": "Today on the site, John will take a fresh look at the awful free agent third basemen market and try to consider another possible solution in erstwhile Guardians infielder Gabriel Arias. Later, Peter will bring us one of ",
           "image": ""
         }
       ],
@@ -101,6 +101,13 @@
       "accent": "#df3b31",
       "posts": [
         {
+          "title": "Yankees To Sign Tyler Austin To Minor League Deal",
+          "url": "https://www.mlbtraderumors.com/2026/12/yankees-to-sign-tyler-austin-to-minor-league-deal.html",
+          "published": "2026-12-30T17:04:28+00:00",
+          "excerpt": "The Yankees are bringing first baseman Tyler Austin back to the organization. Joel Sherman of the New York Post reports that Austin has agreed to a split contract with the club. He’d make $2.25MM if he reaches the majors",
+          "image": ""
+        },
+        {
           "title": "Yankees Rumors: García, Warren, Weathers, Volpe",
           "url": "https://www.mlbtraderumors.com/2026/12/yankees-rumors-garcia-warren-weathers-volpe.html",
           "published": "2026-12-27T20:25:39+00:00",
@@ -127,13 +134,6 @@
           "published": "2026-12-16T17:55:12+00:00",
           "excerpt": "Luis Avilán had a ten-year career as a left-handed reliever. Born in Venezuela, the Braves signed him as an international amateur in 2005. He worked his way up the minor league ladder and made his major league debut in 2",
           "image": ""
-        },
-        {
-          "title": "Giants Acquire International Bonus Money From Yankees",
-          "url": "https://www.mlbtraderumors.com/2026/12/giants-acquire-international-bonus-money-from-yankees.html",
-          "published": "2026-12-15T18:05:08+00:00",
-          "excerpt": "Dec. 15: The Giants added $250K in pool space with this swap, Romero further reports. Dec. 13: The Giants are sending infielder/outfielder Evan Estévez and right-hander José Trevizo to the Yankees for international bonus",
-          "image": ""
         }
       ],
       "status": "ok"
@@ -147,39 +147,39 @@
       "accent": "#1c4d8c",
       "posts": [
         {
-          "title": "Yankees’ hitting coach search looks even more embarrassing after rumored candidate leaves for Japan",
-          "url": "https://yanksgoyard.com/yankees-hitting-coach-search-looks-even-more-embarrassing-after-rumored-candidate-leaves-for-japan?utm_source=RSS",
-          "published": "2026-12-29T15:24:00+00:00",
-          "excerpt": "Joe Dillon interviewed for the Yankees’ hitting coach job, then took a job in Japan instead, making New York’s endless search look even worse.",
-          "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_2400,h_1350,x_0,y_94/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/43/01mb06kp1qqjjsrwjzcy.jpg"
+          "title": "It turns out the Yankees' possible Luis Garcia Jr. third base plan is already unraveling",
+          "url": "https://yanksgoyard.com/it-turns-out-the-yankees-possible-luis-garcia-jr-third-base-plan-is-already-unraveling?utm_source=RSS",
+          "published": "2026-12-30T16:48:00+00:00",
+          "excerpt": "After making it seem like Luis Garcia Jr. could be an option at third base for the New York Yankees, it looks like that plan has taken steps backward.",
+          "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_5096,h_2866,x_424,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/43/01mb24pfejkwj7aj6565.jpg"
         },
         {
-          "title": "Yankees' hypothetical amnesty decision if MLB institutes salary cap is tougher than you think",
-          "url": "https://yanksgoyard.com/yankees-hypothetical-amnesty-decision-if-mlb-institutes-salary-cap-is-tougher-than-you-think?utm_source=RSS",
-          "published": "2026-12-29T13:11:30+00:00",
-          "excerpt": "The New York Yankees could benefit from a potential amnesty clause, but deciding the best way to use it could be a little tricky.",
-          "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_3908,h_2198,x_0,y_163/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/43/01mad03mrmwvcpja61ye.jpg"
+          "title": "One of Yankees’ biggest trade busts surfaces with Mariners on minor-league contract",
+          "url": "https://yanksgoyard.com/one-of-yankees-biggest-trade-busts-surfaces-with-mariners-on-minor-league-contract?utm_source=RSS",
+          "published": "2026-12-30T14:56:53+00:00",
+          "excerpt": "The New York Yankees are still haunted by one of their most disappointing trade deadlines deals in recent memory.",
+          "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_5889,h_3312,x_0,y_243/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/43/01mb1zcc0nddsnv5k1qs.jpg"
         },
         {
-          "title": "Anthony Rizzo detailing Yankees' 2022 ALCS trickery has fans re-living nightmare",
-          "url": "https://yanksgoyard.com/anthony-rizzo-detailing-yankees-2022-alcs-trickery-has-fans-re-living-nightmare?utm_source=RSS",
-          "published": "2026-12-28T22:59:54+00:00",
-          "excerpt": "Another embarrassing moment for the Yankees featured the Astros eliminating them from the playoffs for the third time in 2022.",
-          "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_2923,h_1644,x_0,y_119/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/43/01ma4mknbcg263v5v7h2.jpg"
+          "title": "Yankees prospect you've never heard of cracks top rankings after unexpected 2026 showing",
+          "url": "https://yanksgoyard.com/yankees-prospect-you-have-never-heard-of-cracks-top-rankings-after-unexpected-2026-showing?utm_source=RSS",
+          "published": "2026-12-30T12:13:00+00:00",
+          "excerpt": "New York Yankees prospect Jackson Lovich had a tremendous 2026 season that skyrocketed his reputation at 23 years old.",
+          "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4926,h_2770,x_0,y_150/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/43/01mapy63v90sq3032zmc.jpg"
         },
         {
-          "title": "Dodgers' laughable infield rumors could open the Yankees' door to Anthony Volpe replacement",
-          "url": "https://yanksgoyard.com/dodgers-laughable-infield-rumors-could-open-the-yankees-door-to-anthony-volpe-replacement?utm_source=RSS",
-          "published": "2026-12-28T22:25:00+00:00",
-          "excerpt": "The New York Yankees could benefit from the Los Angeles Dodgers targeting infield options, including Isiah Kiner-Falefa, and trading for Tommy Edman.",
-          "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_5220,h_2936,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/43/01m7n4t6mj9p21zp66k2.jpg"
+          "title": "Yankees bring back Aaron Judge's 2016 running mate in surprise top prospect reunion",
+          "url": "https://yanksgoyard.com/yankees-bring-back-aaron-judge-2016-running-mate-in-surprise-top-prospect-reunion?utm_source=RSS",
+          "published": "2026-12-30T00:31:20+00:00",
+          "excerpt": "Tyler Austin returns to the New York Yankees on a minor-league deal.",
+          "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_2800,h_1575,x_0,y_956/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/43/01mb252z6a907d0hhg1t.jpg"
         },
         {
-          "title": "Yankees made the right move after Dodgers tried swiping key coach this offseason",
-          "url": "https://yanksgoyard.com/yankees-made-the-right-move-after-dodgers-tried-swiping-key-coach-this-offseason?utm_source=RSS",
-          "published": "2026-12-28T16:04:00+00:00",
-          "excerpt": "According to ESPN's Buster Olney, the Dodgers made an attempt to hire Yankees new catching coach Aaron Gershenfeld.",
-          "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4321,h_2430,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/43/01mamqnk16p8gcddsebt.jpg"
+          "title": "MLB insider affirms which Yankees aren’t safe as lockout freezes trade buzz in time",
+          "url": "https://yanksgoyard.com/mlb-insider-affirms-which-yankees-arent-safe-as-lockout-freezes-trade-buzz-in-time?utm_source=RSS",
+          "published": "2026-12-30T00:03:00+00:00",
+          "excerpt": "The Yankees could reportedly trade these players after the lockout.",
+          "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_2838,h_1596,x_0,y_61/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/43/01maq2xz1nxmzyjt6y2y.jpg"
         }
       ],
       "status": "ok"
@@ -202,7 +202,7 @@
         {
           "title": "20 exciting prospects set for professional debuts in 2027",
           "url": "https://www.mlb.com/yankees/news/top-prospects-set-for-minor-league-debuts-in-2027",
-          "published": "2026-12-29T20:00:08+00:00",
+          "published": "2026-12-30T05:12:00+00:00",
           "excerpt": "",
           "image": ""
         },
